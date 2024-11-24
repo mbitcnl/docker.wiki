@@ -1,4 +1,4 @@
-this is een quik description how to enable OAuth authentication with Microsoft Entra ID on Immich
+This is an quick description how to enable OAuth authentication with Microsoft Entra ID on Immich
 
 # Microsoft Entra ID Connect
 Create an App registration for Immich with
@@ -9,7 +9,7 @@ Create an App registration for Immich with
 
 ## Web Redirect URIs
 
-whitelist 2 redirect URIS on Entra ID admin console:
+Whitelist 2 redirect URIS on Entra ID admin console:
 
 `https://<immich-domainname>/auth/login`
 
