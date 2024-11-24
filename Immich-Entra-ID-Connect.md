@@ -10,7 +10,9 @@ Create an App registration for Immich with
 ## Web Redirect URIs
 
 whitelist 2 redirect URIS on Entra ID admin console:
+
 `https://<immich-domainname>/auth/login`
+
 `https://<immich-domainname>api/oauth/mobile-redirect`
 
 <img width="979" alt="image" src="https://github.com/user-attachments/assets/f683af28-bfd0-434c-a7a2-712ed2b04b53">
